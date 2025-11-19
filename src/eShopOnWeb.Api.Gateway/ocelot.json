@@ -1,0 +1,79 @@
+{
+  "Routes": [
+    {
+      "UpstreamHttpMethod": [ "Get", "Delete" ],
+      "UpstreamPathTemplate": "/gateway/catalog-items/{id}",
+      "DownstreamPathTemplate": "/api/catalog-items/{id}",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 52080
+        }
+      ],
+    },
+    {
+      "UpstreamHttpMethod": [ "Get" ],
+      "UpstreamPathTemplate": "/gateway/catalog-items{params}",
+      "DownstreamPathTemplate": "/api/catalog-items{params}",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 52080
+        }
+      ],
+    },
+    {
+      "UpstreamHttpMethod": [ "Get" ],
+      "UpstreamPathTemplate": "/gateway/catalog-items/count{params}",
+      "DownstreamPathTemplate": "/api/catalog-items/count{params}",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 52080
+        }
+      ],
+    },
+    {
+      "UpstreamHttpMethod": [ "Post", "Put" ],
+      "UpstreamPathTemplate": "/gateway/catalog-items",
+      "DownstreamPathTemplate": "/api/catalog-items",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 52080
+        }
+      ],
+    },
+    {
+      "UpstreamHttpMethod": [ "Get" ],
+      "UpstreamPathTemplate": "/gateway/catalog-brands{everything}",
+      "DownstreamPathTemplate": "/api/catalog-brands{everything}",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 52080
+        }
+      ],
+    },
+    {
+      "UpstreamHttpMethod": [ "Get" ],
+      "UpstreamPathTemplate": "/gateway/catalog-types{everything}",
+      "DownstreamPathTemplate": "/api/catalog-types{everything}",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 52080
+        }
+      ],
+    }
+  ],
+  "GlobalConfiguration": {
+    "BaseUrl": "http://api.eshoponweb-gateway.com"
+  }
+}
